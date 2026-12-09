@@ -11,16 +11,6 @@
     inset: 0;
 }
 
-.hotspot {
-    position: absolute;
-    cursor: pointer;
-}
-
-.object {
-    position: absolute;
-    cursor: pointer;
-}
-
 /* Layer order */
 #background-layer { z-index: 0; }
 #objects-layer { z-index: 1; }
@@ -44,6 +34,10 @@
 /* UI */
 #ui-layer {
     pointer-events: none;
+}
+
+#ui-layer img {
+    position: absolute;
 }
 
 #ui-layer button,
