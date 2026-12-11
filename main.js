@@ -10,11 +10,11 @@ function drawUI() {
     const rightPos = "right: 50px; top: 35%;"
     
 
-    let leftArr   = $("<img>").attr("src", "assets/arrow_left.png");
+    let leftArr   = $("<img>").attr("src", "assets/left_arr.png");
     leftArr   = leftArr.attr("style", leftPos);
-    let rightArr  = $("<img>").attr("src", "assets/arrow_right.png");
+    let rightArr  = $("<img>").attr("src", "assets/right_arr.png");
     rightArr   = rightArr.attr("style", rightPos);
-    let inventory = $("<img>").attr("src", "assets/ui.png");
+    let inventory = $("<img>").attr("src", "assets/inventory.png");
     inventory   = inventory.attr("style", "position: absolute; bottom: 5%; left: 20%");
 
 
@@ -41,13 +41,6 @@ function draw(state) {
     }
 }
 
-function handleInput() {
-    $("#key").click(function() {
-        console.log("Got key!");
-        $(this).remove();
-    });
-}
-
 function main() {
     console.log("Game started");
 
@@ -55,7 +48,6 @@ function main() {
     console.log("State: " + state);
 
     draw(state);
-    handleInput();
 }
 
 main();
