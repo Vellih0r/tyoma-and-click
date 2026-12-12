@@ -17,5 +17,4 @@ function frame() {
 }
 setTimeout(frame, 1000/FPS);
 
-vs = [];
-fs = []
+// add vs and fs here...
