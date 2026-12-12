@@ -28,7 +28,7 @@ function drawUI() {
 
   let iHLs = $(".inventorySlot")
   let hlWidht = iHLs.first().width()
-  let pos = widthDiff/2 * 1.1;
+  let pos = widthDiff/2 * 1.13;
   iHLs.each(function() {
     $(this).css({
       left: pos + "px",
