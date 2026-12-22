@@ -1,7 +1,7 @@
 const GameState = {
   PLAYING: 0,
   PAUSE: 1,
-  CUTSCENE: 2
+  DIALOG: 2
 };
 
 
@@ -51,7 +51,7 @@ function draw(state) {
     case GameState.PAUSE:
       throw new Erorr("Pause not implemented");
       break;
-    case GameState.CUTSCENE:
+    case GameState.DIALOG:
       throw new Erorr("Cutscene not implemented");
       break;
     default:
